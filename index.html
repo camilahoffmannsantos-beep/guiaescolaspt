@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<!-- saved from url=(0085)file:///C:/Users/camila/Downloads/escola-em-portugal-guia-maes-brasileiras%20(2).html -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Escola em Portugal – Guia para Mães Brasileiras</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --verde-agua: #4A7C6F;
+    --verde-claro: #7BAE9F;
+    --creme: #F7F3EE;
+    --creme-escuro: #EDE6DB;
+    --terracota: #C26B4A;
+    --terracota-claro: #E8997A;
+    --texto: #2C2C2C;
+    --texto-suave: #6B6B6B;
+    --branco: #FFFFFF;
+    --azul-noite: #1C2B3A;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--creme);
+    color: var(--texto);
+    line-height: 1.7;
+    font-size: 16px;
+  }
+
+  /* CAPA */
+  .capa {
+    background: var(--azul-noite);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 40px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .capa::before {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 400px; height: 400px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(74,124,111,0.25) 0%, transparent 70%);
+  }
+
+  .capa::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; left: -80px;
+    width: 350px; height: 350px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(194,107,74,0.2) 0%, transparent 70%);
+  }
+
+  .capa-badge {
+    font-family: 'Dancing Script', cursive;
+    color: var(--terracota-claro);
+    font-size: 1.3rem;
+    margin-bottom: 24px;
+    letter-spacing: 1px;
+  }
+
+  .capa h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--branco);
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    line-height: 1.2;
+    max-width: 700px;
+    margin-bottom: 16px;
+  }
+
+  .capa h1 em {
+    color: var(--verde-claro);
+    font-style: italic;
+  }
+
+  .capa-subtitulo {
+    color: rgba(255,255,255,0.65);
+    font-size: 1.1rem;
+    max-width: 500px;
+    margin: 16px auto 48px;
+    font-weight: 300;
+  }
+
+  .capa-autora {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .capa-autora span {
+    color: rgba(255,255,255,0.5);
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .capa-autora strong {
+    color: var(--branco);
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+  }
+
+  .capa-linha {
+    width: 60px;
+    height: 2px;
+    background: var(--terracota);
+    margin: 0 auto 32px;
+  }
+
+  .capa-icone {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* ÍNDICE */
+  .indice {
+    background: var(--branco);
+    padding: 80px 40px;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .secao-label {
+    font-family: 'Dancing Script', cursive;
+    color: var(--terracota);
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+    display: block;
+  }
+
+  .indice h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: var(--azul-noite);
+    margin-bottom: 48px;
+  }
+
+  .indice-lista {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .indice-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--creme-escuro);
+    cursor: default;
+  }
+
+  .indice-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: var(--creme-escuro);
+    font-weight: 700;
+    min-width: 40px;
+    line-height: 1;
+  }
+
+  .indice-item:hover .indice-num { color: var(--verde-agua); transition: color 0.2s; }
+
+  .indice-titulo {
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--texto);
+  }
+
+  .indice-desc {
+    font-size: 0.85rem;
+    color: var(--texto-suave);
+    margin-top: 2px;
+  }
+
+  /* PÁGINA */
+  .pagina {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 80px 40px;
+  }
+
+  .pagina + .pagina {
+    border-top: 1px solid var(--creme-escuro);
+  }
+
+  /* CABEÇALHO DE CAPÍTULO */
+  .capitulo-header {
+    margin-bottom: 48px;
+  }
+
+  .capitulo-num {
+    font-family: 'Dancing Script', cursive;
+    color: var(--terracota);
+    font-size: 1.1rem;
+    display: block;
+    margin-bottom: 8px;
+  }
+
+  .capitulo-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+    color: var(--azul-noite);
+    line-height: 1.25;
+  }
+
+  .capitulo-linha {
+    width: 48px;
+    height: 3px;
+    background: var(--verde-agua);
+    margin-top: 20px;
+  }
+
+  /* TEXTO */
+  .texto p {
+    margin-bottom: 20px;
+    color: var(--texto);
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .texto p:last-child { margin-bottom: 0; }
+
+  .texto strong { color: var(--azul-noite); font-weight: 600; }
+
+  /* DESTAQUE */
+  .destaque {
+    background: var(--azul-noite);
+    color: var(--branco);
+    border-radius: 12px;
+    padding: 28px 32px;
+    margin: 36px 0;
+    position: relative;
+  }
+
+  .destaque p {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    font-style: italic;
+    line-height: 1.6;
+    color: rgba(255,255,255,0.9);
+    margin: 0;
+  }
+
+  .destaque::before {
+    content: '"';
+    position: absolute;
+    top: -10px; left: 24px;
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem;
+    color: var(--verde-agua);
+    line-height: 1;
+    opacity: 0.5;
+  }
+
+  /* TABELA DE CICLOS */
+  .tabela-ciclos {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 32px 0;
+    font-size: 0.9rem;
+  }
+
+  .tabela-ciclos thead tr {
+    background: var(--azul-noite);
+    color: var(--branco);
+  }
+
+  .tabela-ciclos th {
+    padding: 14px 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+
+  .tabela-ciclos td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--creme-escuro);
+    vertical-align: top;
+  }
+
+  .tabela-ciclos tr:nth-child(even) td { background: var(--creme); }
+  .tabela-ciclos tr:last-child td { border-bottom: none; }
+
+  .ciclo-tag {
+    display: inline-block;
+    background: var(--verde-agua);
+    color: var(--branco);
+    font-size: 0.7rem;
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+  }
+
+  .ciclo-tag.obrig { background: var(--terracota); }
+  .ciclo-tag.opcional { background: var(--texto-suave); }
+
+  /* CARDS */
+  .cards-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 32px 0;
+  }
+
+  .card {
+    background: var(--branco);
+    border-radius: 12px;
+    padding: 24px;
+    border-left: 4px solid var(--verde-agua);
+  }
+
+  .card.terracota { border-left-color: var(--terracota); }
+
+  .card-emoji { font-size: 1.6rem; margin-bottom: 12px; display: block; }
+  .card h4 { font-family: 'Playfair Display', serif; font-size: 1.05rem; color: var(--azul-noite); margin-bottom: 8px; }
+  .card p { font-size: 0.9rem; color: var(--texto-suave); line-height: 1.6; margin: 0; }
+
+  /* LISTA PRIORIDADES */
+  .lista-prioridades {
+    list-style: none;
+    margin: 24px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .lista-prioridades li {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 14px 18px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 8px;
+    font-size: 0.9rem;
+    color: var(--texto);
+  }
+
+  .bg-escuro .lista-prioridades li {
+    background: rgba(255,255,255,0.08);
+    color: rgba(255,255,255,0.85);
+  }
+
+  .prioridade-num {
+    background: var(--azul-noite);
+    color: var(--branco);
+    font-size: 0.75rem;
+    font-weight: 700;
+    width: 24px; height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  /* HORÁRIOS */
+  .horarios {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin: 32px 0;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--creme-escuro);
+  }
+
+  .horario-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 24px;
+    background: var(--branco);
+    border-bottom: 1px solid var(--creme-escuro);
+  }
+
+  .horario-item:last-child { border-bottom: none; }
+
+  .horario-hora {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--verde-agua);
+    min-width: 130px;
+  }
+
+  .horario-desc { font-size: 0.9rem; color: var(--texto); flex: 1; }
+  .horario-tag {
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 20px;
+    background: var(--creme-escuro);
+    color: var(--texto-suave);
+    white-space: nowrap;
+  }
+
+  .horario-tag.gratuito { background: rgba(74,124,111,0.15); color: var(--verde-agua); }
+  .horario-tag.pago { background: rgba(194,107,74,0.15); color: var(--terracota); }
+
+  /* AVISO */
+  .aviso {
+    background: rgba(194,107,74,0.08);
+    border: 1px solid rgba(194,107,74,0.25);
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin: 28px 0;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+
+  .aviso-emoji { font-size: 1.3rem; flex-shrink: 0; margin-top: 2px; }
+  .aviso p { font-size: 0.9rem; color: var(--texto); margin: 0; line-height: 1.6; }
+  .aviso strong { color: var(--terracota); }
+
+  /* SEÇÃO REGIÕES */
+  .regiao-card {
+    background: var(--branco);
+    border-radius: 12px;
+    padding: 28px 32px;
+    margin-bottom: 20px;
+  }
+
+  .regiao-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--creme-escuro);
+  }
+
+  .regiao-emoji { font-size: 1.6rem; }
+
+  .regiao-header h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: var(--azul-noite);
+  }
+
+  .escola-tipo {
+    margin-bottom: 16px;
+  }
+
+  .escola-tipo-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--texto-suave);
+    margin-bottom: 8px;
+    display: block;
+  }
+
+  .escola-lista {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .escola-lista li {
+    font-size: 0.9rem;
+    color: var(--texto);
+    padding: 8px 12px;
+    background: var(--creme);
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .escola-lista li span {
+    font-size: 0.75rem;
+    color: var(--texto-suave);
+    font-style: italic;
+  }
+
+  /* DICAS FINAIS */
+  .dicas-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 32px 0;
+  }
+
+  .dica-card {
+    background: var(--branco);
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .dica-card h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    color: var(--azul-noite);
+  }
+
+  .dica-card p { font-size: 0.88rem; color: var(--texto-suave); margin: 0; line-height: 1.6; }
+
+  /* FUNDO ALTERNADO */
+  .bg-escuro { background: var(--azul-noite); }
+  .bg-escuro .pagina { color: var(--branco); }
+  .bg-escuro .capitulo-header h2 { color: var(--branco); }
+  .bg-escuro .texto p { color: rgba(255,255,255,0.8); }
+  .bg-escuro .card { background: rgba(255,255,255,0.06); border-color: var(--verde-agua); }
+  .bg-escuro .card h4 { color: var(--branco); }
+  .bg-escuro .card p { color: rgba(255,255,255,0.65); }
+  .bg-escuro .regiao-card { background: rgba(255,255,255,0.06); }
+  .bg-escuro .regiao-header { border-bottom-color: rgba(255,255,255,0.1); }
+  .bg-escuro .regiao-header h3 { color: var(--branco); }
+  .bg-escuro .escola-lista li { background: rgba(255,255,255,0.08); color: rgba(255,255,255,0.85); }
+
+  .bg-verde { background: var(--verde-agua); }
+  .bg-verde .pagina { color: var(--branco); }
+  .bg-verde .capitulo-header h2 { color: var(--branco); }
+  .bg-verde .capitulo-num { color: rgba(255,255,255,0.7); }
+  .bg-verde .texto p { color: rgba(255,255,255,0.88); }
+  .bg-verde .texto strong { color: var(--branco); }
+  .bg-verde .capitulo-linha { background: var(--creme); }
+  .bg-verde .aviso { background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.2); }
+  .bg-verde .aviso p { color: rgba(255,255,255,0.9); }
+
+  /* CTA FINAL */
+  .cta-final {
+    background: var(--terracota);
+    padding: 80px 40px;
+    text-align: center;
+    color: var(--branco);
+  }
+
+  .cta-final h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    margin-bottom: 16px;
+  }
+
+  .cta-final p {
+    font-size: 1.05rem;
+    opacity: 0.88;
+    max-width: 520px;
+    margin: 0 auto 36px;
+    line-height: 1.7;
+  }
+
+  .cta-botao {
+    display: inline-block;
+    background: var(--branco);
+    color: var(--terracota);
+    font-weight: 700;
+    padding: 16px 36px;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+  }
+
+  .cta-handle {
+    margin-top: 24px;
+    opacity: 0.75;
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.3rem;
+  }
+
+  /* SEPARADOR */
+  .separador {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 40px 0;
+  }
+
+  .separador-linha { flex: 1; height: 1px; background: var(--creme-escuro); }
+  .separador-icone { color: var(--verde-agua); font-size: 1rem; }
+
+  /* NOTA RODAPÉ */
+  .nota {
+    font-size: 0.78rem;
+    color: var(--texto-suave);
+    font-style: italic;
+    border-top: 1px solid var(--creme-escuro);
+    padding-top: 20px;
+    margin-top: 40px;
+  }
+
+  @media (max-width: 600px) {
+    .pagina { padding: 60px 24px; }
+    .cards-grid, .dicas-grid { grid-template-columns: 1fr; }
+    .horario-hora { min-width: 100px; font-size: 0.9rem; }
+    .horario-tag { display: none; }
+    .tabela-ciclos { font-size: 0.8rem; }
+    .tabela-ciclos th, .tabela-ciclos td { padding: 10px 10px; }
+    .capa h1 { font-size: 2rem; }
+    .indice { padding: 60px 24px; }
+    .cta-final { padding: 60px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- CAPA -->
+<section class="capa">
+  <div class="capa-icone">🏫</div>
+  <span class="capa-badge">Portugal Além do Guia</span>
+  <h1>Escola em Portugal:<br><em>o guia</em> para mães brasileiras</h1>
+  <p class="capa-subtitulo">Tudo o que você precisa saber antes de chegar — escolas públicas, particulares e internacionais explicadas de forma simples.</p>
+  <div class="capa-linha"></div>
+  <div class="capa-autora">
+    <span>por</span>
+    <strong>Camila Hoffmann · Portugal Além do Guia</strong>
+  </div>
+</section>
+
+<!-- ÍNDICE -->
+<section style="background: var(--branco);">
+  <div class="indice">
+    <span class="secao-label">O que você vai encontrar aqui</span>
+    <h2>Índice</h2>
+    <ul class="indice-lista">
+      <li class="indice-item">
+        <span class="indice-num">01</span>
+        <div>
+          <div class="indice-titulo">Como funciona o sistema escolar em Portugal</div>
+          <div class="indice-desc">Os ciclos de ensino, idades e comparação com o Brasil</div>
+        </div>
+      </li>
+      <li class="indice-item">
+        <span class="indice-num">02</span>
+        <div>
+          <div class="indice-titulo">O que são os Agrupamentos de Escolas</div>
+          <div class="indice-desc">A lógica por trás da escola pública em Portugal</div>
+        </div>
+      </li>
+      <li class="indice-item">
+        <span class="indice-num">03</span>
+        <div>
+          <div class="indice-titulo">Como funciona a matrícula</div>
+          <div class="indice-desc">Prazos, prioridades, documentos e o Portal das Matrículas</div>
+        </div>
+      </li>
+      <li class="indice-item">
+        <span class="indice-num">04</span>
+        <div>
+          <div class="indice-titulo">Escola Pública: o que esperar</div>
+          <div class="indice-desc">AECs, CAF, alimentação, calendário e muito mais</div>
+        </div>
+      </li>
+      <li class="indice-item">
+        <span class="indice-num">05</span>
+        <div>
+          <div class="indice-titulo">Escolas Particulares e Internacionais</div>
+          <div class="indice-desc">Quando vale a pena, o que perguntar e onde pesquisar por região</div>
+        </div>
+      </li>
+      <li class="indice-item">
+        <span class="indice-num">06</span>
+        <div>
+          <div class="indice-titulo">Dicas práticas de quem já passou por isso</div>
+          <div class="indice-desc">O que eu aprendi e o que eu gostaria de ter sabido antes</div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- INTRODUÇÃO -->
+<section>
+  <div class="pagina">
+    <div class="capitulo-header">
+      <span class="capitulo-num">Antes de começar</span>
+      <h2>Por que criei este guia</h2>
+      <div class="capitulo-linha"></div>
+    </div>
+    <div class="texto">
+      <p>Quando cheguei a Portugal com meu filho, uma das minhas maiores ansiedades era a escola. Não é simples entender um sistema diferente do zero, com terminologias novas, prazos que você não conhece e nenhuma rede de apoio para explicar o bê-á-bá.</p>
+      <p>Fui aprendendo aos poucos — e hoje posso dizer que o sistema escolar português me surpreendeu positivamente em muitos aspectos. Mas também aprendi que existem coisas que, se eu soubesse antes, teriam poupado tempo, stress e algumas pesquisas desesperadas às 23h.</p>
+      <p>Este guia é o que eu queria ter recebido antes de chegar. Não é um guia oficial — é o olhar de uma mãe brasileira que passou por isso e quer tornar o caminho mais fácil para quem vem a seguir.</p>
+    </div>
+    <div class="destaque">
+      <p>Este guia é um ponto de partida, não uma verdade absoluta. Cada cidade, cada escola, cada autarquia funciona de forma diferente. Use as informações aqui para fazer as perguntas certas — e chegue com menos medo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CAPÍTULO 1 -->
+<section style="background: var(--creme-escuro);">
+  <div class="pagina">
+    <div class="capitulo-header">
+      <span class="capitulo-num">Capítulo 01</span>
+      <h2>Como funciona o sistema escolar em Portugal</h2>
+      <div class="capitulo-linha"></div>
+    </div>
+    <div class="texto">
+      <p>A primeira coisa a entender é que o sistema escolar português tem uma estrutura diferente da brasileira — mas não é difícil de compreender. Veja como funciona:</p>
+    </div>
+
+    <table class="tabela-ciclos">
+      <thead>
+        <tr>
+          <th>Etapa</th>
+          <th>Idades</th>
+          <th>Anos</th>
+          <th>Equivalente no Brasil</th>
+          <th>Obrigatório?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Pré-escolar (jardim de infância)</strong></td>
+          <td>3 – 5 anos</td>
+          <td>—</td>
+          <td>Educação Infantil</td>
+          <td><span class="ciclo-tag opcional">Opcional</span></td>
+        </tr>
+        <tr>
+          <td><strong>1.º Ciclo (Ensino Primário)</strong></td>
+          <td>6 – 10 anos</td>
+          <td>1.º ao 4.º ano</td>
+          <td>Fundamental I (1º ao 4º)</td>
+          <td><span class="ciclo-tag obrig">Obrigatório</span></td>
+        </tr>
+        <tr>
+          <td><strong>2.º Ciclo</strong></td>
+          <td>10 – 12 anos</td>
+          <td>5.º e 6.º ano</td>
+          <td>Fundamental I (5º e 6º)</td>
+          <td><span class="ciclo-tag obrig">Obrigatório</span></td>
+        </tr>
+        <tr>
+          <td><strong>3.º Ciclo</strong></td>
+          <td>12 – 15 anos</td>
+          <td>7.º ao 9.º ano</td>
+          <td>Fundamental II</td>
+          <td><span class="ciclo-tag obrig">Obrigatório</span></td>
+        </tr>
+        <tr>
+          <td><strong>Ensino Secundário</strong></td>
+          <td>15 – 18 anos</td>
+          <td>10.º ao 12.º ano</td>
+          <td>Ensino Médio</td>
+          <td><span class="ciclo-tag obrig">Obrigatório</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="aviso">
+      <span class="aviso-emoji">⚠️</span>
+      <p><strong>Ponto de atenção para mães de crianças pequenas:</strong> o pré-escolar (jardim de infância) não é obrigatório — mas o Estado é obrigado a garantir vaga para crianças a partir dos 4 anos, se os pais quiserem. Isso significa que a demanda é alta e as vagas são disputadas. Quanto mais cedo você pesquisar, melhor.</p>
+    </div>
+
+    <div class="texto">
+      <p>A escolaridade obrigatória começa aos 6 anos, com o ingresso no 1.º Ciclo — e vai até aos 18 anos ou até concluir o 12.º ano (equivalente ao Ensino Médio). Isso significa que, a partir dos 6 anos, <strong>o Estado tem a obrigação de garantir vaga</strong> para o seu filho na escola pública.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CAPÍTULO 2 -->
+<section>
+  <div class="pagina">
+    <div class="capitulo-header">
+      <span class="capitulo-num">Capítulo 02</span>
+      <h2>O que são os Agrupamentos de Escolas</h2>
+      <div class="capitulo-linha"></div>
+    </div>
+    <div class="texto">
+      <p>Esta foi uma das coisas que mais me confundiu no início: o que é um "agrupamento de escolas"? No Brasil, cada escola é uma unidade independente. Em Portugal, funciona de outra forma.</p>
+      <p>Um <strong>Agrupamento de Escolas</strong> é um conjunto de estabelecimentos de ensino que funcionam juntos sob a mesma gestão — pode incluir jardins de infância, escolas do 1.º ciclo, escolas do 2.º e 3.º ciclo, e até o ensino secundário, tudo na mesma "família".</p>
+    </div>
+
+    <div class="cards-grid">
+      <div class="card">
+        <span class="card-emoji">🏘️</span>
+        <h4>Um por freguesia</h4>
+        <p>Em geral, existe um agrupamento por freguesia. Nas freguesias maiores pode haver mais de um.</p>
+      </div>
+      <div class="card">
+        <span class="card-emoji">📍</span>
+        <h4>A morada define a escola</h4>
+        <p>O seu filho será encaminhado para a escola dentro do agrupamento da sua área de residência.</p>
+      </div>
+      <div class="card terracota">
+        <span class="card-emoji">🔗</span>
+        <h4>Continuidade garantida</h4>
+        <p>Dentro do mesmo agrupamento, a transição de ciclo é automática — sem precisar disputar nova vaga.</p>
+      </div>
+      <div class="card terracota">
+        <span class="card-emoji">🌐</span>
+        <h4>Como encontrar o seu</h4>
+        <p>Acesse o site da DGEstE (dgeste.mec.pt) ou contacte a Câmara Municipal da cidade onde vai morar.</p>
+      </div>
+    </div>
+
+    <div class="destaque">
+      <p>Antes de assinar o contrato de arrendamento, pesquise qual é o agrupamento de escolas da área. A morada é o fator mais importante na hora de conseguir vaga.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CAPÍTULO 3 -->
+<section class="bg-escuro">
+  <div class="pagina">
+    <div class="capitulo-header">
+      <span class="capitulo-num" style="color: var(--verde-claro);">Capítulo 03</span>
+      <h2>Como funciona a matrícula</h2>
+      <div class="capitulo-linha" style="background: var(--terracota-claro);"></div>
+    </div>
+    <div class="texto">
+      <p>A matrícula em Portugal é feita online, através do <strong style="color: var(--verde-claro);">Portal das Matrículas</strong> (portaldasmatriculas.edu.gov.pt). O período normal vai de abril a junho de cada ano, com variações por nível de ensino.</p>
+      <p>Se não for possível fazer online, é possível ir presencialmente à sede do agrupamento de escolas da sua área de residência.</p>
+    </div>
+
+    <div class="aviso" style="background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.3); margin: 24px 0;">
+      <span class="aviso-emoji">🚨</span>
+      <p style="color: rgba(255,255,255,0.85);"><strong style="color: var(--terracota-claro);">Atenção para quem ainda está no Brasil:</strong> o acesso ao Portal das Matrículas exige autenticação com NIF e senha do Portal das Finanças, Chave Móvel Digital ou Cartão de Cidadão. A boa notícia: <strong style="color: var(--branco);">é possível tirar o NIF ainda no Brasil</strong>. Se você fizer isso com antecedência e já solicitar a senha do Portal das Finanças — que pode chegar por correio —, consegue fazer a matrícula online sem problemas. O segredo é se organizar cedo. Caso não tenha conseguido a tempo, <strong style="color: var(--branco);">contacte diretamente o agrupamento de escolas por e-mail</strong> assim que souber a sua morada. As secretarias estão habituadas a lidar com famílias em processo de chegada e costumam encontrar uma solução — foi exatamente assim que eu resolvi.</p>
+    </div>
+
+    <div style="margin: 32px 0;">
+      <p style="font-size: 0.8rem; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-bottom: 16px;">Prioridades de preenchimento de vagas</p>
+      <ul class="lista-prioridades">
+        <li><span class="prioridade-num">1</span> Alunos com necessidades educativas específicas</li>
+        <li><span class="prioridade-num">2</span> Alunos que já frequentaram a educação pré-escolar ou básica no mesmo agrupamento</li>
+        <li><span class="prioridade-num">3</span> Irmãos que já estudam no mesmo estabelecimento</li>
+        <li><span class="prioridade-num">4</span> Beneficiários de Ação Social Escolar (ASE) residentes na área</li>
+        <li><span class="prioridade-num">5</span> Beneficiários de ASE cujos pais trabalhem na área</li>
+        <li><span class="prioridade-num">6</span> Residentes na área de influência da escola</li>
+      </ul>
+    </div>
+
+    <div class="aviso" style="background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.15);">
+      <span class="aviso-emoji">💡</span>
+      <p style="color: rgba(255,255,255,0.85);"><strong style="color: var(--terracota-claro);">Para filhos acima de 6 anos:</strong> a lei garante vaga em escola pública. Se não houver vaga na escola indicada como preferência, o Ministério da Educação é responsável por encontrar um lugar no agrupamento mais próximo. Você não ficará sem escola.</p>
+    </div>
+
+    <div class="aviso" style="background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.15); margin-top: 16px;">
+      <span class="aviso-emoji">📄</span>
+      <p style="color: rgba(255,255,255,0.85);"><strong style="color: var(--verde-claro);">Documentos para estrangeiros:</strong> passaporte ou autorização de residência, histórico escolar apostilado, cartão de utente de saúde e NIF. Algumas escolas pedem declaração de equivalência de notas emitida pela Embaixada do Brasil.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CAPÍTULO 4 -->
+<section>
+  <div class="pagina">
+    <div class="capitulo-header">
+      <span class="capitulo-num">Capítulo 04</span>
+      <h2>Escola Pública: o que esperar</h2>
+      <div class="capitulo-linha"></div>
+    </div>
+    <div class="texto">
+      <p>A escola pública portuguesa surpreendeu muitas mães brasileiras — inclusive a mim. Não só pela qualidade, mas pelos serviços que existem dentro da escola e que no Brasil provavelmente você pagaria separado.</p>
+    </div>
+
+    <div class="separador">
+      <div class="separador-linha"></div>
+      <span class="separador-icone">🎨</span>
+      <div class="separador-linha"></div>
+    </div>
+
+    <h3 style="font-family: &#39;Playfair Display&#39;, serif; color: var(--azul-noite); font-size: 1.3rem; margin-bottom: 16px;">AECs — Atividades de Enriquecimento Curricular</h3>
+    <div class="texto">
+      <p>As AECs são atividades extracurriculares oferecidas pela própria escola pública, destinadas aos alunos do 1.º Ciclo (1.º ao 4.º ano). São de oferta obrigatória em todas as escolas públicas — mas a inscrição é opcional.</p>
+      <p>O melhor: são <strong>totalmente gratuitas</strong>. E acontecem depois das aulas, das 16h às 17h30.</p>
+      <p>Exemplos de atividades que você pode encontrar (varia por escola e município):</p>
+    </div>
+
+    <div class="cards-grid" style="margin-top: 20px;">
+      <div class="card">
+        <span class="card-emoji">🎵</span>
+        <h4>Música</h4>
+        <p>Iniciação musical, percussão, flauta e teoria musical de forma lúdica.</p>
+      </div>
+      <div class="card">
+        <span class="card-emoji">🎭</span>
+        <h4>Teatro</h4>
+        <p>Expressão dramática, encenações e desenvolvimento da criatividade.</p>
+      </div>
+      <div class="card">
+        <span class="card-emoji">🕺</span>
+        <h4>Hip Hop</h4>
+        <p>Dança, ritmo e expressão corporal — muito popular entre os miúdos.</p>
+      </div>
+      <div class="card">
+        <span class="card-emoji">🍳</span>
+        <h4>Culinária</h4>
+        <p>Receitas simples, educação alimentar e experiência prática na cozinha.</p>
+      </div>
+      <div class="card">
+        <span class="card-emoji">🎨</span>
+        <h4>Artes</h4>
+        <p>Pintura, escultura, desenho e expressão plástica em geral.</p>
+      </div>
+      <div class="card">
+        <span class="card-emoji">🎲</span>
+        <h4>Jogos Tradicionais</h4>
+        <p>Jogos típicos portugueses que transmitem cultura e trabalho em equipa.</p>
+      </div>
+      <div class="card">
+        <span class="card-emoji">📚</span>
+        <h4>Leitura</h4>
+        <p>Animação à leitura, clubes de livros e desenvolvimento do hábito literário.</p>
+      </div>
+      <div class="card">
+        <span class="card-emoji">🚲</span>
+        <h4>Sobre Rodas</h4>
+        <p>Atividades com bicicleta, patins e skate — educação física com movimento.</p>
+      </div>
+    </div>
+
+    <div class="separador">
+      <div class="separador-linha"></div>
+      <span class="separador-icone">🤝</span>
+      <div class="separador-linha"></div>
+    </div>
+
+    <h3 style="font-family: &#39;Playfair Display&#39;, serif; color: var(--azul-noite); font-size: 1.3rem; margin-bottom: 16px;">CAF — Componente de Apoio à Família</h3>
+    <div class="texto">
+      <p>A CAF é um serviço socioeducativo criado para encaixar na vida real dos pais que trabalham. Funciona antes e depois das aulas, e também durante as interrupções letivas (férias).</p>
+      <p>Não é uma escola separada, não é uma babá — é uma associação <strong>dentro da própria escola</strong>, com profissionais qualificados.</p>
+      <p>Além do acolhimento básico, a CAF pode oferecer atividades pagas (como aulas de instrumentos, dança e capoeira) a preços muito mais acessíveis do que uma escola particular. O valor varia por município e pode ser proporcional à renda familiar.</p>
+    </div>
+
+    <div class="horarios">
+      <div class="horario-item">
+        <div class="horario-hora">9h – 15h30</div>
+        <div class="horario-desc">Aulas regulares (componente curricular)</div>
+        <span class="horario-tag gratuito">Gratuito</span>
+      </div>
+      <div class="horario-item">
+        <div class="horario-hora">16h – 17h30</div>
+        <div class="horario-desc">AECs — Atividades de Enriquecimento Curricular</div>
+        <span class="horario-tag gratuito">Gratuito</span>
+      </div>
+      <div class="horario-item">
+        <div class="horario-hora">17h45 – 18h30</div>
+        <div class="horario-desc">Atividades da CAF (ex: violão, dança, reforço)</div>
+        <span class="horario-tag pago">Pago (acessível)</span>
+      </div>
+    </div>
+
+    <div class="aviso">
+      <span class="aviso-emoji">⚠️</span>
+      <p><strong>Atenção:</strong> os horários acima são um exemplo real — mas cada escola funciona de forma diferente. Confirme sempre com o agrupamento da sua área os horários e atividades disponíveis.</p>
+    </div>
+
+    <div class="separador">
+      <div class="separador-linha"></div>
+      <span class="separador-icone">🍽️</span>
+      <div class="separador-linha"></div>
+    </div>
+
+    <h3 style="font-family: &#39;Playfair Display&#39;, serif; color: var(--azul-noite); font-size: 1.3rem; margin-bottom: 16px;">Outras surpresas boas da escola pública</h3>
+    <div class="cards-grid">
+      <div class="card">
+        <span class="card-emoji">🥣</span>
+        <h4>A sopa é coisa séria</h4>
+        <p>O almoço tem sopa todos os dias — e ela é de verdade. Muitas escolas ainda permitem que os pais provem a comida.</p>
+      </div>
+      <div class="card">
+        <span class="card-emoji">🎻</span>
+        <h4>Orquestra nas escolas</h4>
+        <p>Alguns agrupamentos têm orquestra. Sim, orquestra. Na escola pública. Gratuita.</p>
+      </div>
+      <div class="card terracota">
+        <span class="card-emoji">🚲</span>
+        <h4>Comboio de bicicleta</h4>
+        <p>Em algumas cidades, as crianças vão para a escola em comboio de bicicleta com monitor — uma tradição encantadora.</p>
+      </div>
+      <div class="card terracota">
+        <span class="card-emoji">📚</span>
+        <h4>Manuais gratuitos</h4>
+        <p>Os livros didáticos são gratuitos para os alunos do ensino básico nas escolas públicas.</p>
+      </div>
+    </div>
+
+    <p class="nota">* A oferta de cada escola depende do município, da autarquia e dos recursos disponíveis. As informações acima são gerais — sempre confirme com a escola específica da sua área.</p>
+  </div>
+</section>
+
+<!-- CAPÍTULO 5 -->
+<section style="background: var(--creme-escuro);">
+  <div class="pagina">
+    <div class="capitulo-header">
+      <span class="capitulo-num">Capítulo 05</span>
+      <h2>Escolas Particulares e Internacionais</h2>
+      <div class="capitulo-linha"></div>
+    </div>
+    <div class="texto">
+      <p>Nem toda família vai optar pela escola pública — e tudo bem. As escolas particulares e internacionais em Portugal têm perfis e propósitos muito diferentes entre si.</p>
+    </div>
+
+    <div class="cards-grid" style="margin: 28px 0;">
+      <div class="card">
+        <span class="card-emoji">🏫</span>
+        <h4>Escola Particular</h4>
+        <p>Segue o currículo português, mas com estrutura, metodologia ou valores próprios. Pode ser laica ou religiosa. Turmas menores e mais atenção individual são comuns.</p>
+      </div>
+      <div class="card terracota">
+        <span class="card-emoji">🌍</span>
+        <h4>Escola Internacional</h4>
+        <p>Currículos como IB (International Baccalaureate) ou currículos britânicos, americanos e outros. Ideal para famílias em trânsito ou que pretendem ensino em inglês.</p>
+      </div>
+    </div>
+
+    <div class="texto">
+      <p><strong>O que perguntar antes de escolher uma escola particular:</strong></p>
+    </div>
+
+    <ul class="lista-prioridades" style="margin: 20px 0;">
+      <li style="background: var(--branco); color: var(--texto);"><span class="prioridade-num">→</span> Qual é o projeto educativo da escola?</li>
+      <li style="background: var(--branco); color: var(--texto);"><span class="prioridade-num">→</span> Há apoio para crianças estrangeiras ou em adaptação linguística?</li>
+      <li style="background: var(--branco); color: var(--texto);"><span class="prioridade-num">→</span> Como funciona o processo de admissão e quais são os documentos?</li>
+      <li style="background: var(--branco); color: var(--texto);"><span class="prioridade-num">→</span> A escola tem transporte ou cantina?</li>
+      <li style="background: var(--branco); color: var(--texto);"><span class="prioridade-num">→</span> Quais atividades extracurriculares estão incluídas e quais são pagas à parte?</li>
+    </ul>
+
+    <div class="separador">
+      <div class="separador-linha"></div>
+      <span class="separador-icone">📍</span>
+      <div class="separador-linha"></div>
+    </div>
+
+    <h3 style="font-family: &#39;Playfair Display&#39;, serif; color: var(--azul-noite); font-size: 1.3rem; margin-bottom: 20px;">Escolas por região para pesquisar</h3>
+
+    <div class="aviso" style="margin-bottom: 28px;">
+      <span class="aviso-emoji">💬</span>
+      <p>Este guia não indica preços e não é uma lista exaustiva. O objetivo é dar um ponto de partida para a sua pesquisa. Acesse os sites das escolas, agende visitas e converse com outras mães da região.</p>
+    </div>
+
+    <div class="regiao-card">
+      <div class="regiao-header">
+        <span class="regiao-emoji">🏙️</span>
+        <h3>Grande Lisboa <span style="font-size: 0.8rem; font-weight: 400; color: var(--texto-suave); font-family: &#39;Inter&#39;, sans-serif;">Lisboa, Oeiras, Cascais, Sintra, Estoril e região</span></h3>
+      </div>
+      <div class="escola-tipo">
+        <span class="escola-tipo-label">Escolas Internacionais</span>
+        <ul class="escola-lista">
+          <li>St. Julian's School <span>Currículo britânico, Carcavelos</span></li>
+          <li>Carlucci American International School (CAISL) <span>Currículo americano, Linhó/Sintra</span></li>
+          <li>Lycée Français Charles Lepierre <span>Currículo francês, Lisboa</span></li>
+          <li>Deutsche Schule Lissabon <span>Currículo alemão, Lisboa</span></li>
+          <li>International School of Lisbon (ISL) <span>IB — International Baccalaureate, Lisboa</span></li>
+          <li>Tasis Portugal <span>Currículo americano e IB, Sintra</span></li>
+          <li>Park International School <span>Currículo britânico, Cascais</span></li>
+          <li>Escola Internacional de Cascais (EIC) <span>Bilingue, currículo português, Cascais</span></li>
+          <li>Escola Internacional de Oeiras (EIO) <span>Currículo português + componente internacional</span></li>
+          <li>CLIP – Colégio Luso-Internacional <span>IB e currículo português, Lisboa</span></li>
+        </ul>
+      </div>
+      <div class="escola-tipo" style="margin-top: 16px;">
+        <span class="escola-tipo-label">Escolas Particulares de Referência</span>
+        <ul class="escola-lista">
+          <li>Colégio Valsassina <span>Particular, desde 1898, Lisboa</span></li>
+          <li>Colégio São João de Brito <span>Jesuíta, do pré-escolar ao secundário, Lisboa</span></li>
+          <li>Colégio da Torre <span>Particular, Lisboa</span></li>
+          <li>Colégio Salesianos de Manique <span>Salesiano, muito procurado, Cascais</span></li>
+          <li>Colégio São Francisco Xavier <span>Jesuíta, Algés/Oeiras</span></li>
+          <li>Colégio Amor de Deus <span>Católico, Cascais</span></li>
+          <li>Colégio Planalto <span>Rede nacional, várias localizações na região</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="regiao-card">
+      <div class="regiao-header">
+        <span class="regiao-emoji">🌉</span>
+        <h3>Porto</h3>
+      </div>
+      <div class="escola-tipo">
+        <span class="escola-tipo-label">Escolas Internacionais</span>
+        <ul class="escola-lista">
+          <li>CLIP – Colégio Luso-Internacional do Porto <span>IB e currículo português</span></li>
+          <li>Oporto British School <span>Currículo britânico, desde 1894</span></li>
+          <li>Escola Alemã do Porto <span>Currículo alemão</span></li>
+        </ul>
+      </div>
+      <div class="escola-tipo" style="margin-top: 16px;">
+        <span class="escola-tipo-label">Escolas Particulares de Referência</span>
+        <ul class="escola-lista">
+          <li>Colégio Almeida Garrett <span>Muito conceituado no Porto</span></li>
+          <li>Colégio Efanor <span>Particular, bons resultados académicos</span></li>
+          <li>Colégio Nossa Senhora do Rosário <span>Dominicano, tradicional</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="regiao-card">
+      <div class="regiao-header">
+        <span class="regiao-emoji">☀️</span>
+        <h3>Algarve</h3>
+      </div>
+      <div class="escola-tipo">
+        <span class="escola-tipo-label">Escolas Internacionais</span>
+        <ul class="escola-lista">
+          <li>Nobel International School Algarve <span>Currículo britânico, em Lagos</span></li>
+          <li>Algarve International School (AIS) <span>Currículo britânico, em Albufeira</span></li>
+          <li>Vilamoura International School <span>Currículo britânico, em Vilamoura</span></li>
+        </ul>
+      </div>
+      <div class="escola-tipo" style="margin-top: 16px;">
+        <span class="escola-tipo-label">Escolas Particulares</span>
+        <ul class="escola-lista">
+          <li>Colégio Salesianos de Faro <span>Salesiano, do pré-escolar ao secundário</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="regiao-card">
+      <div class="regiao-header">
+        <span class="regiao-emoji">🌿</span>
+        <h3>Leiria</h3>
+      </div>
+      <div class="escola-tipo">
+        <span class="escola-tipo-label">Escolas Particulares de Referência</span>
+        <ul class="escola-lista">
+          <li>Colégio Dinis de Melo <span>Tradicional em Leiria</span></li>
+          <li>Externato Cooperativo da Benedita <span>Cooperativo, muito conceituado na região</span></li>
+          <li>Colégio Rainha Santa Isabel <span>Católico, Leiria</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="regiao-card">
+      <div class="regiao-header">
+        <span class="regiao-emoji">⛪</span>
+        <h3>Braga</h3>
+      </div>
+      <div class="escola-tipo">
+        <span class="escola-tipo-label">Escolas Particulares de Referência</span>
+        <ul class="escola-lista">
+          <li>Colégio Internato dos Carvalhos <span>Tradicional e muito procurado no norte</span></li>
+          <li>Colégio Paulo VI <span>Católico, Braga</span></li>
+          <li>Colégio Didálvi <span>Particular, com boas referências na região</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="nota">* Esta lista é indicativa e foi compilada com base em escolas conhecidas publicamente. Sempre verifique a existência, oferta atual e condições diretamente com cada instituição antes de tomar qualquer decisão.</p>
+  </div>
+</section>
+
+<!-- CAPÍTULO 6 -->
+<section class="bg-verde">
+  <div class="pagina">
+    <div class="capitulo-header">
+      <span class="capitulo-num">Capítulo 06</span>
+      <h2>Dicas de quem já passou por isso</h2>
+      <div class="capitulo-linha"></div>
+    </div>
+    <div class="texto">
+      <p>Estas são as coisas que aprendi na prática — e que nenhum guia oficial vai te contar:</p>
+    </div>
+
+    <div class="dicas-grid" style="margin-top: 32px;">
+      <div class="dica-card">
+        <span style="font-size: 1.5rem;">🏠</span>
+        <h4>Escolha a morada pensando na escola</h4>
+        <p>Antes de alugar, pesquise o agrupamento da área. Uma rua de diferença pode significar uma escola diferente.</p>
+      </div>
+      <div class="dica-card">
+        <span style="font-size: 1.5rem;">📅</span>
+        <h4>Fique atenta aos prazos</h4>
+        <p>As matrículas abrem em abril. Se chegar depois disso, não desespere — contacte o agrupamento e pergunte o que fazer.</p>
+      </div>
+      <div class="dica-card">
+        <span style="font-size: 1.5rem;">📋</span>
+        <h4>Traga documentos do Brasil apostilados</h4>
+        <p>Histórico escolar, declaração de conclusão de ano e caderneta de vacinação. Apostile antes de vir — facilita muito.</p>
+      </div>
+      <div class="dica-card">
+        <span style="font-size: 1.5rem;">👀</span>
+        <h4>Visite a escola antes de decidir</h4>
+        <p>Para particulares, agende uma visita. A sensação do ambiente diz muito sobre o que o seu filho vai viver lá.</p>
+      </div>
+      <div class="dica-card">
+        <span style="font-size: 1.5rem;">💬</span>
+        <h4>Entre nos grupos de brasileiros</h4>
+        <p>Procure grupos de mães brasileiras na sua cidade no Facebook e WhatsApp. As dicas práticas vêm de quem viveu.</p>
+      </div>
+      <div class="dica-card">
+        <span style="font-size: 1.5rem;">🧘</span>
+        <h4>Dê tempo para a adaptação</h4>
+        <p>O sotaque, o vocabulário diferente, os professores novos — tudo isso leva tempo. Seja gentil com o seu filho e consigo mesma nesse processo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final">
+  <h2>Boa sorte nessa nova fase! 🇵🇹</h2>
+  <p>Se este guia foi útil, partilha com outra mãe que também está a planear a mudança. Uma informação certa na hora certa faz toda a diferença.</p>
+  <a href="https://www.instagram.com/portugalalemdoguia" target="_blank" class="cta-botao">Seguir no Instagram</a>
+  <div class="cta-handle">@portugalalemodoguia</div>
+</section>
+
+
+
+</body></html>
